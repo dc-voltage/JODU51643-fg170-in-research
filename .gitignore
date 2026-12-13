@@ -1,0 +1,32 @@
+# Proprietary firmware images & archives
+*.ffw
+*.ubi
+*.img
+*.bin
+*.elf
+*.zip
+*.tgz
+*.tar.gz
+*.tar.bz2
+
+# Extracted filesystems & device backups
+rootfs/
+sysfs_extracted/
+firmware_analysis/
+backup_extracted/
+backup.cfg
+*.sec
+
+# Keys, certificates & secrets
+*.pem
+*.crt
+*.key
+*Password*
+*.env
+.env
+
+# Python / IDE / OS
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
