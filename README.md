@@ -1,5 +1,9 @@
 # JODU51643 (FG170-IN) Firmware Architecture & Read-Only Research
 
+> **IMPORTANT DISCLAIMER**
+>
+> This repository and its linked content are strictly for educational and research purposes. We do not support, promote, or encourage any illegal activities or Terms of Service violations. Modifying your ODU/IDU devices or firmware carries inherent risks, including voiding your warranty or permanently bricking your device. Proceed entirely at your own risk. The devices used for this research were obtained from the second-hand/scrap market and are not associated with any active official ISP subscription. We strongly discourage anyone from retaining or modifying equipment that is still under an active service agreement.
+
 Read-only static analysis and architectural documentation for **Sercomm / Fibocom FG170-IN (`JODU51643_REL_31_00_00_S`)**, built on Qualcomm `sdxlemur` (`BOOT.MXF.1.1.1-00217-Olympic-2_1`).
 
 > **Scope & Safety Notice:** This repository contains **only sanitized technical documentation** produced via read-only static analysis. Proprietary firmware binaries (`.ffw`, `.ubi`, `.zip`), extracted root filesystem contents, device backups (`.sec`, `.cfg`), certificates, and credentials are intentionally excluded via `.gitignore`.
